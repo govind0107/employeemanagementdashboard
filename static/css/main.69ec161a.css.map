@@ -1,0 +1,1 @@
+{"version":3,"file":"static/css/main.69ec161a.css","mappings":"AAAA,cAAc,CACd,oBAAoB,CACpB,mBAAmB,CAEnB,aACE,UACE,sBACF,CACF","sources":["index.css"],"sourcesContent":["@tailwind base;\n@tailwind components;\n@tailwind utilities;\n\n@media print {\n  .no-print {\n    display: none !important;\n  }\n}\n"],"names":[],"ignoreList":[],"sourceRoot":""}

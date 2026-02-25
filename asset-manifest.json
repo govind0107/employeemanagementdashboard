@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/employeemanagementdashboard/static/css/main.69ec161a.css",
+    "main.js": "/employeemanagementdashboard/static/js/main.89c48268.js",
+    "static/js/453.bfcf36c4.chunk.js": "/employeemanagementdashboard/static/js/453.bfcf36c4.chunk.js",
+    "index.html": "/employeemanagementdashboard/index.html",
+    "main.69ec161a.css.map": "/employeemanagementdashboard/static/css/main.69ec161a.css.map",
+    "main.89c48268.js.map": "/employeemanagementdashboard/static/js/main.89c48268.js.map",
+    "453.bfcf36c4.chunk.js.map": "/employeemanagementdashboard/static/js/453.bfcf36c4.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.69ec161a.css",
+    "static/js/main.89c48268.js"
+  ]
+}

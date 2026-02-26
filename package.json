@@ -1,5 +1,4 @@
 {
-  "homepage": "https://govind0107.github.io/employeemanagementdashboard",
   "name": "employeemanagementdashboard",
   "version": "0.1.0",
   "private": true,
@@ -42,9 +41,9 @@
     ]
   },
   "devDependencies": {
-    "autoprefixer": "^10.4.23",
+    "autoprefixer": "^10.4.27",
     "gh-pages": "^6.3.0",
     "postcss": "^8.5.6",
-    "tailwindcss": "^4.1.18"
+    "tailwindcss": "^4.2.1"
   }
 }
